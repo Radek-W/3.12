@@ -82,7 +82,7 @@ function BMI() {
     }
 
     
-    document.write("BMI: " + bmi.toFixed(1) + " — " + komentarz);
+    document.write("BMI: " + bmi.toFixed(1) + " " + komentarz);
 } BMI();
 
 //STARSZY: wczyta z 2 pól tekstowych daty urodzenia dwóch osób, następnie wypisze komunikat w wyskakującym okienku z informacją, która z tych osób jest starsza
